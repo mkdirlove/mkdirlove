@@ -1,19 +1,3 @@
-<h1 align="center">
-  <br>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=ff2e2e&width=435&lines=With+great+power+comes+great+responsibility.;Kein+system+ist+sicher!;I+use+arch+btw.+%3C3" alt="Typing SVG" /></a>
-</h1>
-
-<p align="center">
-  <b>Jayson San Buenaventura</b> · <i>aka mkdirlove</i><br>
-  Junior penetration tester &amp; Python dev · Philippines 🇵🇭
-</p>
-
-<p align="center">
-  <a href="https://mkdirlove.github.io"><img src="https://img.shields.io/badge/Portfolio-mkdirlove.github.io-ff2e2e?style=for-the-badge&logo=githubpages&logoColor=white"></a>
-</p>
-
----
-
 ### 🔭 What I do
 - **Web & wireless penetration testing** — breaking things so they can be fixed
 - **Python** for tooling, automation and security scripts
