@@ -2,7 +2,7 @@
   <br>
   <a href="#"><img src="https://raw.githubusercontent.com/mkdirlove/mkdirlove/master/redteam-kali.svg" height="300" width="300" alt="Kali Red Team logo"></a>
   <br>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=00F737&width=435&lines=With+great+power+comes+great+responsibility.;Kein+system+ist+sicher!;I+use+arch+btw.+%3C3" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=ff2e2e&width=435&lines=With+great+power+comes+great+responsibility.;Kein+system+ist+sicher!;I+use+arch+btw.+%3C3" alt="Typing SVG" /></a>
 </h1>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mkdirlove.github.io"><img src="https://img.shields.io/badge/Portfolio-mkdirlove.github.io-00F737?style=for-the-badge&logo=githubpages&logoColor=black"></a>
+  <a href="https://mkdirlove.github.io"><img src="https://img.shields.io/badge/Portfolio-mkdirlove.github.io-ff2e2e?style=for-the-badge&logo=githubpages&logoColor=white"></a>
 </p>
 
 ---
@@ -39,14 +39,14 @@
 
 ### 📊 GitHub stats
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mkdirlove&show_icons=true&theme=chartreuse-dark&hide_border=true&cache_seconds=3200" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkdirlove&layout=compact&theme=chartreuse-dark&hide_border=true&cache_seconds=3200" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mkdirlove&show_icons=true&hide_border=true&title_color=ff2e2e&icon_color=ff2e2e&text_color=ffffff&bg_color=0d0d0d&ring_color=ff2e2e&cache_seconds=3200" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkdirlove&layout=compact&hide_border=true&title_color=ff2e2e&text_color=ffffff&bg_color=0d0d0d&cache_seconds=3200" alt="Top languages" />
 </p>
 
 ### 💬 Ask me about
 Web pentesting · Wireless (Wi-Fi) security · Writing Python security tools
 
 ### 📫 Connect
-[![Portfolio](https://img.shields.io/badge/-Portfolio-00F737?style=flat-square&logo=googlechrome&logoColor=black)](https://mkdirlove.github.io)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-ff2e2e?style=flat-square&logo=googlechrome&logoColor=white)](https://mkdirlove.github.io)
 
 <p align="center"><i>No system is safe.</i> ⚡</p>

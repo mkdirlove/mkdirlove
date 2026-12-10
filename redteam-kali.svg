@@ -12,7 +12,7 @@
 
   <!-- backdrop -->
   <circle cx="150" cy="150" r="145" fill="url(#bg)" stroke="#ff1a1a" stroke-width="3"/>
-  <circle cx="150" cy="150" r="132" fill="none" stroke="#00F737" stroke-width="1" stroke-dasharray="4 6" opacity="0.6"/>
+  <circle cx="150" cy="150" r="132" fill="none" stroke="#ff2e2e" stroke-width="1" stroke-dasharray="4 6" opacity="0.6"/>
 
   <!-- targeting reticle -->
   <g filter="url(#glow)" stroke="#ff2e2e" fill="none" stroke-width="4">
@@ -27,7 +27,7 @@
 
   <!-- terminal prompt inside the reticle -->
   <text x="150" y="140" text-anchor="middle" font-family="Fira Code, Courier New, monospace"
-        font-size="30" font-weight="700" fill="#00F737" filter="url(#glow)">root#</text>
+        font-size="30" font-weight="700" fill="#ff2e2e" filter="url(#glow)">root#</text>
 
   <!-- wordmark -->
   <text x="150" y="250" text-anchor="middle" font-family="Fira Code, Courier New, monospace"
