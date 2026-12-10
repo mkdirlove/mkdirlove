@@ -1,3 +1,11 @@
+<h1 align="center">
+  <br>
+  <img src="https://raw.githubusercontent.com/mkdirlove/mkdirlove/master/8bit-skull.gif" width="288" alt="8-bit skull" />
+  <br>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=ff2e2e&width=435&lines=With+great+power+comes+great+responsibility.;Kein+system+ist+sicher!;I+use+arch+btw.+%3C3" alt="Typing SVG" /></a>
+</h1>
+
+
 ### 🔭 What I do
 - **Web & wireless penetration testing** — breaking things so they can be fixed
 - **Python** for tooling, automation and security scripts
