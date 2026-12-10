@@ -32,8 +32,3 @@
 
 ### 💬 Ask me about
 Web Pentesting · Wireless (Wi-Fi) Security
-
-### 📫 Connect
-[![Portfolio](https://img.shields.io/badge/-Portfolio-ff2e2e?style=flat-square&logo=googlechrome&logoColor=white)](https://mkdirlove.github.io)
-
-<p align="center"><i>No system is safe.</i> ⚡</p>
