@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <img src="https://raw.githubusercontent.com/mkdirlove/mkdirlove/master/8bit-skull.gif" width="288" alt="8-bit skull" />
+  <img src="https://raw.githubusercontent.com/mkdirlove/mkdirlove/master/terminal.gif" width="460" alt="Linux terminal typing commands" />
 </h1>
 
 
