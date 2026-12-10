@@ -24,7 +24,7 @@
 </p>
 
 ### 💬 Ask me about
-Web pentesting · Wireless (Wi-Fi) security · Writing Python security tools
+Web Pentesting · Wireless (Wi-Fi) Security
 
 ### 📫 Connect
 [![Portfolio](https://img.shields.io/badge/-Portfolio-ff2e2e?style=flat-square&logo=googlechrome&logoColor=white)](https://mkdirlove.github.io)
