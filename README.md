@@ -7,6 +7,7 @@
 ### 🔭 What I do
 - **Web & wireless penetration testing** — breaking things so they can be fixed
 - **Python** for tooling, automation and security scripts
+- Playing CTF at [HackerDNA](https://hackerdna.com/users/mkdirlove)
 - **Linux** all the way (yes, Arch 🐧)
 
 ### 🌱 Currently
