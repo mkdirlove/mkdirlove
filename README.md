@@ -10,6 +10,7 @@
 - Playing CTF at [HackerDNA](https://hackerdna.com/users/mkdirlove)
 - **Linux** all the way (yes, Arch 🐧)
 
+
 ### 🌱 Currently
 - Learning **Python for penetration testing**
 - Building [wraith](https://github.com/mkdirlove/wraith)
@@ -22,7 +23,7 @@
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
 
 ### 💬 Ask me about
 Web Pentesting · Wireless (Wi-Fi) Security
