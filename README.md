@@ -1,7 +1,5 @@
 <h1 align="center">
   <br>
-  <a href="#"><img src="https://raw.githubusercontent.com/mkdirlove/mkdirlove/master/redteam-kali.svg" height="300" width="300" alt="Kali Red Team logo"></a>
-  <br>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=ff2e2e&width=435&lines=With+great+power+comes+great+responsibility.;Kein+system+ist+sicher!;I+use+arch+btw.+%3C3" alt="Typing SVG" /></a>
 </h1>
 
