@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="#"><img src="https://raw.githubusercontent.com/mkdirlove/mkdirlove/master/2.png" height="300" width="300" alt="mkdirlove"></a>
+  <a href="#"><img src="https://raw.githubusercontent.com/mkdirlove/mkdirlove/master/redteam-kali.svg" height="300" width="300" alt="Kali Red Team logo"></a>
   <br>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=00F737&width=435&lines=With+great+power+comes+great+responsibility.;Kein+system+ist+sicher!;I+use+arch+btw.+%3C3" alt="Typing SVG" /></a>
 </h1>
@@ -12,8 +12,6 @@
 
 <p align="center">
   <a href="https://mkdirlove.github.io"><img src="https://img.shields.io/badge/Portfolio-mkdirlove.github.io-00F737?style=for-the-badge&logo=githubpages&logoColor=black"></a>
-  <a href="https://twitter.com/jaysonsanbuena1"><img src="https://img.shields.io/badge/Twitter-jaysonsanbuena1-1DA1F2?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://www.youtube.com/c/mr.$ud0"><img src="https://img.shields.io/badge/YouTube-mr.%24ud0-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
 ---
@@ -50,7 +48,5 @@ Web pentesting · Wireless (Wi-Fi) security · Writing Python security tools
 
 ### 📫 Connect
 [![Portfolio](https://img.shields.io/badge/-Portfolio-00F737?style=flat-square&logo=googlechrome&logoColor=black)](https://mkdirlove.github.io)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://twitter.com/jaysonsanbuena1)
-[![YouTube](https://img.shields.io/badge/-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/c/mr.$ud0)
 
 <p align="center"><i>No system is safe.</i> ⚡</p>
