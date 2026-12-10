@@ -24,11 +24,5 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### 📊 GitHub stats
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mkdirlove&show_icons=true&hide_border=true&title_color=ff2e2e&icon_color=ff2e2e&text_color=ffffff&bg_color=0d0d0d&ring_color=ff2e2e&cache_seconds=3200" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkdirlove&layout=compact&hide_border=true&title_color=ff2e2e&text_color=ffffff&bg_color=0d0d0d&cache_seconds=3200" alt="Top languages" />
-</p>
-
 ### 💬 Ask me about
 Web Pentesting · Wireless (Wi-Fi) Security
